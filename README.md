@@ -1,7 +1,7 @@
 # Hi, I'm Rob 👋
 Statistical and Data Consultant. Software Engineer.
 
-[![My Skills](https://skillicons.dev/icons?i=python,r,cpp,git,github,aws,terraform,html,css,js,react,postgres,snowflake&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=aws,r,python,rust,haskell,cpp,spark,snowflake,redshift,terraform,linux,git,github,docker,postgres&theme=light)](https://skillicons.dev)
 
 <!--
 **WRobertLong/WRobertLong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
